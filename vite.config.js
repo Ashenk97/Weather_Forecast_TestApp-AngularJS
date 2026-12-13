@@ -2,11 +2,11 @@ import { defineConfig } from "vite";
 
 export default defineConfig({
   server: {
-    port: 3000,
+    port: 4200,
     open: true,
   },
   preview: {
-    port: 3000,
+    port: 4200,
   },
   build: {
     outDir: "dist",
